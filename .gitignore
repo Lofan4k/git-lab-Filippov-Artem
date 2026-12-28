@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.idea/
+.vscode/
+*.exe
+~$*
+*.zip
+*.rar
+*.7z
+*.aux
+*.log
+*.toc
+*.out
+*.synctex.gz
