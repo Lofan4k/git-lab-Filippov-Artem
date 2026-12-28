@@ -1,0 +1,119 @@
+\documentclass[12pt]{article}
+\usepackage{amsmath}
+\usepackage{amssymb}
+% --- Поддержка русского языка: pdfLaTeX (T2A + babel) или XeLaTeX (fontspec + polyglossia) ---
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T2A]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage[russian]{babel}
+\else
+  \usepackage{fontspec}
+  \usepackage{polyglossia}
+  \setmainlanguage{russian}
+  \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}\setmonofont{Courier New}}{%
+    \IfFontExistsTF{Liberation Serif}{\setmainfont{Liberation Serif}\setmonofont{Liberation Mono}}{%
+      \setmainfont{FreeSerif}\setmonofont{FreeMono}}}
+\fi
+\usepackage{indentfirst}
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+
+\parindent=1in % абзацный отступ
+
+\title{Лабораторная работа 1\\ Основные приёмы набора текста \LaTeX\thanks{Работа выполнена в системе Overleaf.}}
+\author{Филиппов Артём Александрович\thanks{Вариант 13.}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+В работе набрана статья в стиле \texttt{article}: заголовок, автор, благодарность,
+аннотация, параграфы, нумерованные и маркированные списки, оглавление. Во второй
+части набран вариант~13 самостоятельного задания (лекция «Система управления
+вводом-выводом») с многоуровневым нумерованным списком.
+\end{abstract}
+
+\tableofcontents
+
+\part{Практическое задание (задание 2)}
+
+\section{Классификация физических теорий}
+Все физические теории можно разделить на два больших класса:
+\begin{enumerate}
+\renewcommand{\labelenumi}{\arabic{enumi})}
+\item Теории, рассматривающие изменение состояния объектов без определения природы
+этих изменений. Эти теории охватываются понятием механика.
+\item Теории, изучающие природу воздействия на объекты со стороны других объектов.
+Эти теории называют теориями поля.
+\end{enumerate}
+
+\section{Предмет и методы классической механики}
+Предметом классической механики являются медленные движения макроскопических тел.
+
+Основными методами классической механики являются:
+\begin{enumerate}
+\item Ньютоновская механика
+\item Лагранжев формализм
+\item Гамильтонов формализм
+\item Метод Гамильтона--Якоби
+\end{enumerate}
+
+\section{Ньютоновская механика}
+В основу ньютоновского построения классической механики заложены три постулата:
+\begin{itemize}
+\renewcommand{\labelitemi}{$-$}
+\item Первый постулат: существуют локально-инерциальные системы отсчёта.
+\item Второй постулат определяет вид уравнений движения.
+\item Согласно третьему постулату сумма всех сил взаимодействия в замкнутой
+механической системе равна нулю.
+\end{itemize}
+
+\part{Самостоятельное задание, вариант 13}
+
+\begin{center}
+{\LARGE\bf Лекция}\\[4mm]
+{\Large\bf Система управления вводом-выводом}
+\end{center}
+
+В лекции рассматриваются основные физические и логические принципы организации
+ввода-вывода в вычислительных системах. Физические принципы организации ввода-вывода
+
+\begingroup
+\parindent=0pt
+\renewcommand{\labelenumi}{\arabic{enumi}.}
+\renewcommand{\labelenumii}{\arabic{enumi}.\arabic{enumii}.}
+\renewcommand{\labelenumiii}{\arabic{enumi}.\arabic{enumii}.\arabic{enumiii}.}
+\begin{enumerate}
+\item Общие сведения об архитектуре компьютера
+ \begin{enumerate}
+ \item Структура контроллера устройства
+ \item Опрос устройств и прерывания. Исключительные ситуации и системные вызовы
+ \item Прямой доступ к памяти (Direct Memory Access -- DMA)
+ \item Логические принципы организации ввода-вывода
+  \begin{enumerate}
+  \item Структура системы ввода-вывода
+  \end{enumerate}
+ \item Систематизация внешних устройств и интерфейс между базовой подсистемой
+ ввода-вывода и драйверами
+ \item Функции базовой подсистемы ввода-вывода
+  \begin{enumerate}
+  \item Блокирующиеся, неблокирующиеся и асинхронные системные вызовы
+  \item Буферизация и кэширование
+  \item Spooling и захват устройств
+  \item Обработка прерываний и ошибок
+  \item Планирование запросов
+  \end{enumerate}
+ \item Алгоритмы планирования запросов к жёсткому диску
+  \begin{enumerate}
+  \item Строение жёсткого диска и параметры планирования
+  \item Алгоритм First Come First Served (FCFS)
+  \item Алгоритм Short Seek Time First (SSTF) Алгоритмы сканирования (SCAN, C-SCAN, LOOK, C-LOOK)
+  \end{enumerate}
+ \end{enumerate}
+\end{enumerate}
+\endgroup
+
+\end{document}
