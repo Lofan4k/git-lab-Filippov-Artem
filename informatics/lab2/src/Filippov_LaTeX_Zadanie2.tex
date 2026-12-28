@@ -1,0 +1,150 @@
+\documentclass[12pt]{article}
+\usepackage{amsmath}
+\usepackage{amssymb}
+% --- Поддержка русского языка: pdfLaTeX (T2A + babel) или XeLaTeX (fontspec + polyglossia) ---
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T2A]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage[russian]{babel}
+\else
+  \usepackage{fontspec}
+  \usepackage{polyglossia}
+  \setmainlanguage{russian}
+  \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}\setmonofont{Courier New}}{%
+    \IfFontExistsTF{Liberation Serif}{\setmainfont{Liberation Serif}\setmonofont{Liberation Mono}}{%
+      \setmainfont{FreeSerif}\setmonofont{FreeMono}}}
+\fi
+\usepackage{indentfirst}
+\usepackage{graphicx}
+\usepackage{multicol}
+\usepackage{color}
+\usepackage{multirow}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+
+\definecolor{red}{rgb}{1,0,0}
+\sloppy
+\emergencystretch=3em
+
+% Текст статьи из лабораторной работы 1 (используется в заданиях 1 и 2)
+\newcommand{\physicsA}{%
+\subsection*{Классификация физических теорий}
+Все физические теории можно разделить на два больших класса: теории, рассматривающие
+изменение состояния объектов без определения природы этих изменений (они охватываются
+понятием механика), и теории, изучающие природу воздействия на объекты со стороны других
+объектов (их называют теориями поля).
+\subsection*{Предмет и методы классической механики}
+Предметом классической механики являются медленные движения макроскопических тел.
+Основными методами классической механики являются ньютоновская механика, лагранжев
+формализм, гамильтонов формализм и метод Гамильтона--Якоби.
+\subsection*{Ньютоновская механика}
+В основу ньютоновского построения классической механики заложены три постулата.
+Первый постулат: существуют локально-инерциальные системы отсчёта. Второй постулат
+определяет вид уравнений движения. Согласно третьему постулату сумма всех сил
+взаимодействия в замкнутой механической системе равна нулю.}
+
+\title{Лабораторная работа 2\\ Создание и редактирование списков и таблиц}
+\author{Филиппов Артём Александрович}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Задание 1. Набор текста в несколько колонок}
+\begin{center}{\large\bfseries Основы классической механики}\end{center}
+
+\textbf{Две колонки} (\verb|\begin{multicols}{2}|):
+\begin{multicols}{2}
+\physicsA
+\end{multicols}
+
+\textbf{Три колонки} (\verb|\begin{multicols}{3}|):
+\begin{multicols}{3}
+\physicsA
+\end{multicols}
+
+\newpage
+\section{Задание 2. Форматирование документа}
+\begin{center}{\large\bfseries Основы классической механики}\end{center}
+
+\begin{center}
+\begin{minipage}{0.85\textwidth}
+\itshape\small
+\textbf{Аннотация.} В статье кратко рассматривается классификация физических теорий,
+предмет и методы классической механики, а также основные постулаты ньютоновской механики.
+\end{minipage}
+\end{center}
+
+\begin{flushleft}{\color{red}\Large\bfseries 1. Классификация физических теорий}\end{flushleft}
+Все физические теории можно разделить на два больших класса:
+\begin{enumerate}
+\renewcommand{\labelenumi}{\arabic{enumi})}
+\item Теории, рассматривающие изменение состояния объектов без определения природы этих
+изменений. Эти теории охватываются понятием \textbf{механика}.
+\item Теории, изучающие природу воздействия на объекты со стороны других объектов. Эти
+теории называют \textbf{теориями поля}.
+\end{enumerate}
+
+\begin{flushleft}{\color{red}\Large\bfseries 2. Предмет и методы классической механики}\end{flushleft}
+Предметом классической механики являются {\slshape медленные движения макроскопических тел}.
+Основными методами классической механики являются:
+\begin{itemize}
+\item {\large Ньютоновская механика}
+\item {\large Лагранжев формализм}
+\item {\large Гамильтонов формализм}
+\item {\large Метод Гамильтона--Якоби}
+\end{itemize}
+
+\begin{flushleft}{\color{red}\Large\bfseries 3. Ньютоновская механика}\end{flushleft}
+В основу ньютоновского построения классической механики заложены три постулата:
+\begin{itemize}
+\renewcommand{\labelitemi}{$-$}
+\item Первый постулат: существуют локально-инерциальные~системы~отсчёта.
+\item Второй постулат определяет вид уравнений движения.
+\item Согласно третьему постулату сумма всех сил взаимодействия в замкнутой механической
+системе равна нулю.
+\end{itemize}
+
+\newpage
+\section{Задание 3. Документ со списком и ссылками}
+\begin{center}
+\fbox{\underline{\Large Правила дорожного движения}}
+\end{center}
+
+\begin{enumerate}
+\item Переходите улицу только на зелёный свет
+\item Стоящий рядом трамвай обходить можно, а автобус --- нет \label{tram}
+\end{enumerate}
+Согласно правилу~\ref{tram}, сформулированному на стр.~\pageref{tram}, обходить стоящий
+автобус нельзя.
+
+\newpage
+\section{Задание 4. Деловое письмо}
+Деловое письмо набрано в отдельном документе стиля \texttt{letter}:
+файл \texttt{Filippov\_LaTeX\_Zadanie2\_letter.tex} (PDF: \texttt{Filippov\_LaTeX\_Zadanie2\_letter.pdf}).
+
+\section{Самостоятельное задание, вариант 8}
+\begin{center}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\multicolumn{6}{|c|}{\textbf{Магазин Детская одежда}}\\
+\hline
+\multirow{2}{*}{\textbf{Наименование}} & \multicolumn{3}{c|}{\textbf{Объем продаж по месяцам}} &
+ \multirow{2}{*}{\textbf{Всего}} & \multirow{2}{*}{\textbf{Максимум}}\\
+\cline{2-4}
+ & \textbf{январь} & \textbf{Февраль} & \textbf{Март} & & \\
+\hline
+Брюки  & 12 & 22 & 10 & 44 & 22\\ \hline
+Жакет  &  5 & 10 & 12 & 27 & 12\\ \hline
+Пиджак & 22 & 10 &  5 & 37 & 22\\ \hline
+Куртка &  7 & 13 & 21 & 41 & 21\\ \hline
+Пальто & 15 &  8 &  4 & 27 & 15\\ \hline
+Жакет  &  7 & 11 & 21 & 39 & 21\\ \hline
+Блузка & 15 & 10 & 20 & 45 & 20\\ \hline
+\textbf{Итого:} & 83 & 84 & 93 & 260 & \\
+\hline
+\end{tabular}
+\end{center}
+
+\end{document}
