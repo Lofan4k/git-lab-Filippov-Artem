@@ -26,7 +26,7 @@ for song, artist in songs.items():
     print(f"{song} – {artist}")
 
 # Проверка наличия информации по запросу
-query = input("\nВведите название песни для поиска: ")
+query = input("\nВведите название песни для поиска: ").strip()
 if query in songs:
     print(f"Песня «{query}» есть в словаре. Исполнитель: {songs[query]}")
 else:
