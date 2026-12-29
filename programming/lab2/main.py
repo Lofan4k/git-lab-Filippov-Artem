@@ -20,6 +20,7 @@ for number, data in enumerate(tests, start=1):
     votes = {}  # ключ - фамилия кандидата, значение - сумма голосов
 
     for line in data:
+        if not line.strip(): continue
         surname, count = line.split()
         votes[surname] = votes.get(surname, 0) + int(count)
 
