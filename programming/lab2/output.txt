@@ -1,0 +1,17 @@
+Пример 1
+Ввод:
+McCain 10
+McCain 5
+Obama 9
+Obama 8
+McCain 1
+Вывод:
+McCain 16
+Obama 17
+
+Пример 2
+Ввод:
+Ivanov 1
+Вывод:
+Ivanov 1
+
