@@ -8,3 +8,5 @@
 
 - [Информатика](informatics/)
 - [Программирование](programming/)
+
+Страница: https://lofan4k.github.io/git-lab-Filippov-Artem/
