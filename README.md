@@ -10,3 +10,8 @@
 - [Программирование](programming/)
 
 Страница: https://lofan4k.github.io/git-lab-Filippov-Artem/
+
+## Пройденные курсы
+
+- [Основы Git и GitHub](certificates/course-1.png)
+- [Система контроля версий. Git/Gitlab](certificates/course-2.png)
