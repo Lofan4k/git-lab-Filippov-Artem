@@ -13,5 +13,5 @@
 
 ## Пройденные курсы
 
-- [Основы Git и GitHub](certificates/course-1.png)
+- [Основы Git и GitHub](certificates/course-1.pdf)
 - [Система контроля версий. Git/Gitlab](certificates/course-2.png)
