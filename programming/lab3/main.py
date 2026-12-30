@@ -53,4 +53,5 @@ def main():
     people = [{'name': 'Anna', 'age': 20}, {'name': 'Ivan', 'age': 25}, {"name": "Olga", "age": 31}]
     print(make_dict(people))
 
-main()
+if __name__ == "__main__":
+    main()
